@@ -1,0 +1,5 @@
+azure-ai-projects>=2.0.0
+azure-identity
+azure-search-documents
+python-docx
+python-dotenv

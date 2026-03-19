@@ -1,0 +1,16 @@
+# Environment variables (contains secrets/endpoints)
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# azd environment state (contains subscription IDs, secrets, etc.)
+infra-setup/.azure/
+
+# OS
+.DS_Store
+Thumbs.db
